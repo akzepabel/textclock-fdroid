@@ -1,0 +1,4 @@
+<resources>
+    <!-- In landscape the preview sits beside the options, in a narrower column. -->
+    <dimen name="settings_preview_height">120dp</dimen>
+</resources>

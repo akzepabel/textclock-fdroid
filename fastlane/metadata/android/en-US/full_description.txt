@@ -1,0 +1,19 @@
+TextClock shows the time on your home screen in German words, the way people say it: "zehn nach halb drei" (twenty to three), "viertel vier" (quarter past three), "fünf vor zwölf" (five to twelve). The widget changes every minute; dots count the minutes between the five-minute steps. No internet access, no ads, no tracking.
+
+The clock and the app are in German.
+
+Set up each widget on its own, with a live preview
+• Colours for the minute words, the hour, the dots and the date
+• Up to 14 fonts (the ones your phone has), bold, letter spacing
+• Size and position of the minute words and the hour: just drag them in the preview
+• Alignment: staggered, centred, left or right
+• Date on or off; a background with adjustable opacity
+• Wording: "viertel / dreiviertel" or "viertel nach / viertel vor", and "zehn vor halb" or "zwanzig nach"
+
+Reliable
+• An exact alarm every minute; the clock keeps running after a restart
+• The app checks exact alarms and battery optimisation and helps you set them up
+• Tapping the widget opens your alarms
+• TalkBack reads the time as one sentence
+
+Requires Android 8.0 or newer.

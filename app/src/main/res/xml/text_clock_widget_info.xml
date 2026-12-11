@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    updatePeriodMillis is a deliberate backstop for the minute alarm chain, not the
+    primary update mechanism. The chain has been observed to vanish without a trace,
+    and this system-owned timer (30 min, the platform minimum) is the only recovery
+    path that survives vendor task killers clearing our own alarms. Do not set it to 0.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="270dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_text_clock"
+    android:widgetCategory="home_screen"
+    android:resizeMode="horizontal|vertical"
+    android:description="@string/widget_description"
+    android:configure="de.akzepabel.textclock.ui.SettingsActivity"
+    android:widgetFeatures="reconfigurable"
+    android:previewLayout="@layout/widget_preview" />

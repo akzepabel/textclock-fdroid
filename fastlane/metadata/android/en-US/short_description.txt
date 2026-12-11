@@ -1,0 +1,1 @@
+A home-screen widget that tells the time in German words

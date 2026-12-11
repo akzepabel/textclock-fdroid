@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fonts and bold come as spans in the text (RemoteViews can't set a typeface). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:importantForAccessibility="yes">
+
+    <ImageView
+        android:id="@+id/widget_background_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_background"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout android:id="@+id/row_dots" style="@style/WidgetRow" android:layout_weight="10">
+            <FrameLayout android:id="@+id/space_start_dots" style="@style/WidgetSpacer" />
+            <TextView android:id="@+id/tv_dots" style="@style/WidgetText.Small" />
+            <FrameLayout android:id="@+id/space_end_dots" style="@style/WidgetSpacer" />
+        </LinearLayout>
+
+        <!-- Room for the minute part and the hour, which sit in their own layers below. -->
+        <FrameLayout style="@style/WidgetSpacer.Vertical" android:layout_weight="80" />
+
+        <LinearLayout android:id="@+id/row_date" style="@style/WidgetRow" android:layout_weight="10">
+            <FrameLayout android:id="@+id/space_start_date" style="@style/WidgetSpacer" />
+            <TextView android:id="@+id/tv_date" style="@style/WidgetText.Small" />
+            <FrameLayout android:id="@+id/space_end_date" style="@style/WidgetSpacer" />
+        </LinearLayout>
+
+    </LinearLayout>
+    <!-- Minute part and hour each get a full-size layer, so each can be moved anywhere in the
+         widget. Unmoved, the lower (upper) half is kept free and the text sits on the centre line;
+         moved, that half is hidden and TextClockWidget pads the layer instead. -->
+    <LinearLayout android:id="@+id/layer_minute_part" style="@style/WidgetLayer">
+        <LinearLayout android:id="@+id/row_minute_part" style="@style/WidgetRow" android:layout_weight="1">
+            <FrameLayout android:id="@+id/space_start_minute_part" style="@style/WidgetSpacer" />
+            <TextView android:id="@+id/tv_minute_part" style="@style/WidgetText.Minute" />
+            <FrameLayout android:id="@+id/space_end_minute_part" style="@style/WidgetSpacer" />
+        </LinearLayout>
+        <FrameLayout android:id="@+id/half_below_minute_part" style="@style/WidgetSpacer.Vertical" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/layer_hour" style="@style/WidgetLayer">
+        <FrameLayout android:id="@+id/half_above_hour" style="@style/WidgetSpacer.Vertical" />
+        <LinearLayout android:id="@+id/row_hour" style="@style/WidgetRow" android:layout_weight="1">
+            <FrameLayout android:id="@+id/space_start_hour" style="@style/WidgetSpacer" />
+            <TextView android:id="@+id/tv_hour" style="@style/WidgetText.Hour"
+                android:text="@string/widget_initial_hour" />
+            <FrameLayout android:id="@+id/space_end_hour" style="@style/WidgetSpacer" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

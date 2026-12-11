@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.TextClock" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/amber</item>
+        <item name="colorOnPrimary">@color/slate_dark</item>
+        <item name="colorSecondary">@color/slate</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/slate</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+    </style>
+</resources>

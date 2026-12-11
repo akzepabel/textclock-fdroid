@@ -1,0 +1,51 @@
+<resources>
+    <!-- Widget rows: a TextView between two spacers. TextClockWidget hides a spacer to align
+         the row left or right (TextView.setGravity is not remotable before API 31). -->
+    <style name="WidgetRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="WidgetSpacer">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="WidgetSpacer.Vertical">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+    </style>
+
+    <style name="WidgetLayer">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="WidgetText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">#7AFFFFFF</item>
+    </style>
+
+    <style name="WidgetText.Small">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="WidgetText.Minute">
+        <item name="android:gravity">bottom</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+    </style>
+
+    <style name="WidgetText.Hour">
+        <item name="android:gravity">top</item>
+    </style>
+</resources>

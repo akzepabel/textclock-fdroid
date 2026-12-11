@@ -1,0 +1,17 @@
+TextClock zeigt die Uhrzeit auf dem Startbildschirm in Worten, so wie man sie sagt: „zehn nach halb drei“, „viertel vier“, „fünf vor zwölf“. Das Widget springt jede Minute um; Punkte zählen die Minuten zwischen den Fünf-Minuten-Schritten. Ohne Internetzugriff, ohne Werbung, ohne Tracking.
+
+Für jedes Widget einstellbar, mit Live-Vorschau
+• Farben für Minutentext, Stunde, Punkte und Datum
+• Bis zu 14 Schriften (die das Gerät mitbringt), fett, Zeichenabstand
+• Größe und Position von Minutentext und Stunde: einfach in der Vorschau verschieben
+• Ausrichtung: versetzt, mittig, links oder rechts
+• Datum ein oder aus, Hintergrund mit einstellbarer Deckkraft
+• Formulierung: „viertel / dreiviertel“ oder „viertel nach / viertel vor“, „zehn vor halb“ oder „zwanzig nach“
+
+Zuverlässig
+• Ein exakter Alarm zu jeder Minute; die Uhr läuft nach einem Neustart weiter
+• Die App prüft exakte Alarme und Akku-Optimierung und hilft beim Einrichten
+• Ein Tipp aufs Widget öffnet die Wecker
+• TalkBack liest die Uhrzeit als ganzen Satz vor
+
+Ab Android 8.0.
